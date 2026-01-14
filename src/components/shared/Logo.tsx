@@ -15,7 +15,7 @@ const Logo = () => {
       >
         <div className="absolute inset-0.5 rounded-full border border-[#B08968]/20"></div>
         <img
-          src="./public/estetica_logo.png"
+          src="https://res.cloudinary.com/dydc6q2fr/image/upload/v1768431341/estetica_logo_by0stb.png"
           alt="Cg Esthetics"
           className="w-8 h-8 sm:w-10 sm:h-10 object-contain relative z-10"
         />

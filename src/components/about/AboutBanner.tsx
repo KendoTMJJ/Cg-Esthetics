@@ -5,7 +5,7 @@ const AboutBanner = () => {
         {/* Imagen izquierda */}
         <div className="relative lg:w-1/2 min-h-75">
           <img
-            src="/Nosotros.png"
+            src="https://res.cloudinary.com/dydc6q2fr/image/upload/v1768431328/Nosotros_zieg8y.png"
             alt="Cabina estética"
             className="absolute inset-0 w-full h-full object-cover"
           />

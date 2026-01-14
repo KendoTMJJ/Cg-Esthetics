@@ -7,7 +7,8 @@ export const services = [
       "Masajes terapéuticos y relajantes diseñados para aliviar el estrés, reducir la tensión muscular y mejorar el bienestar general.",
     duration: "60 min",
     price: "Desde $50.000 COP",
-    image: "/Masajes.png",
+    image:
+      "https://res.cloudinary.com/dydc6q2fr/image/upload/v1768431336/Masajes_vrmshu.png",
   },
   {
     id: 2,
@@ -16,7 +17,8 @@ export const services = [
       "Tratamiento terapéutico que ayuda a eliminar toxinas del cuerpo mediante ionización, promoviendo equilibrio y bienestar.",
     duration: "45 min",
     price: "Desde $50.000 COP",
-    image: "/Desintixicación.png",
+    image:
+      "https://res.cloudinary.com/dydc6q2fr/image/upload/v1768431339/Desintixicaci%C3%B3n_whbxsx.png",
   },
   {
     id: 3,
@@ -25,7 +27,8 @@ export const services = [
       "Procedimientos especializados para rejuvenecer, hidratar y mejorar la textura de la piel del rostro.",
     duration: "60 min",
     price: "Desde $50.000 COP",
-    image: "/t_Faciales.jpeg",
+    image:
+      "https://res.cloudinary.com/dydc6q2fr/image/upload/v1768431321/t_Faciales_zjwsjy.jpg",
   },
   {
     id: 4,
@@ -82,7 +85,8 @@ export const benefits = [
 export const teamMember = {
   name: "Catalina Tobito",
   role: "Directora & Especialista Facial",
-  image: "/personal.jpeg",
+  image:
+    "https://res.cloudinary.com/dydc6q2fr/image/upload/v1768431320/personal_u4z0uy.jpg",
   certifications: [
     "Estética Corporal",
     "Estética con Aparatología Corporal",
